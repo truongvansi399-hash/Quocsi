@@ -6,7 +6,6 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(WardrobeAML SHARED
     main.cpp
-    deps/AML/mod/amlmod.cpp
     deps/AML/mod/logger.cpp
     deps/AML/mod/config.cpp
 )
@@ -16,3 +15,4 @@ target_include_directories(WardrobeAML PRIVATE
 )
 
 target_link_libraries(WardrobeAML PRIVATE log dl)
+
